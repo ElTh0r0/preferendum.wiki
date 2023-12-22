@@ -10,11 +10,7 @@ Define the used timezone (e.g. UTC, Europe/Berlin, ...)\
 _Default:_ 'defaultTimezone' => 'UTC',
 
 #### adminInterface
-Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll on your server via `http://yourdomain.org/preferendum/admin`. Additionally the admin interface provides a [user management](#3.3-usermanagement).
-
-**Default credentials:** admin/admin
-
-If you are enabling this feature, please change the password after the installation!\
+Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](#5-Admin-interface) for more information.
 _Default:_ 'adminInterface' => false,
 
 #### restrictPollCreation
