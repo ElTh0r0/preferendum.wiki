@@ -10,7 +10,7 @@ Define the used timezone (e.g. UTC, Europe/Berlin, ...)\
 _Default:_ 'defaultTimezone' => 'UTC',
 
 #### adminInterface
-Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](#5-Admin-interface) for more information.
+Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](5-Admin-interface) for more information.
 _Default:_ 'adminInterface' => false,
 
 #### restrictPollCreation
