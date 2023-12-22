@@ -6,4 +6,4 @@
   * Microsoft SQL Server (2012 or higher)
   * SQLite 3
 
-For details, see the documentation of CakePHP: https://book.cakephp.org/4/en/installation.html
+For details, see the documentation of CakePHP - current version of PREFERendum is based on **CakePHP v4.x**: https://book.cakephp.org/4/en/installation.html
