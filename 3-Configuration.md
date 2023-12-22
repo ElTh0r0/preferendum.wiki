@@ -18,7 +18,7 @@ Date format for viewing comments (e.g. 'Y-m-d h:i a' or 'd.m.Y H:i'). See: https
 _Default:_ `'dateformatComments' => 'Y-m-d h:i a',`
 
 ### adminInterface
-Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](5-Admin-interface) for more information.
+Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](5-Admin-interface) for more information.\
 _Default:_ `'adminInterface' => false,`
 
 ### restrictPollCreation
