@@ -67,7 +67,7 @@ Send an email after new poll entry. After enabling this feature, it can be dis-/
 Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email](3.1-Email-setup))!\
 _Default:_ 'opt_SendEntryEmail' => false,
 
-### opt_SendEntryEmail
+### opt_SendCommentEmail
 Send an email after new poll comment. After enabling this feature, it can be dis-/enabled for each poll separately and receiver can be defined.\
 Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email](3.1-Email-setup))!\
 _Default:_ 'opt_SendCommentEmail' => false,
