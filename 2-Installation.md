@@ -5,7 +5,9 @@
   - Take care of proper folder permissions, see [CakePHP permissions](https://book.cakephp.org/4/en/installation.html#permissions)
   - Copy `config/app_local.example.php` and rename it to `config/app_local.php`.
 - Install option #2:
-  - Download **source code** from latest release and run `composer install --no-dev`. The install command will download all needed dependencies.
+  - Download **source code** from latest release
+  - Download [Composer](https://getcomposer.org/download/)
+  - Run `composer install --no-dev`. The install command will download all needed dependencies.
 - In `config/app_local.php` change the following entries:
   - Datasources\Default: Set host, username, password, database according to your environment.
   - Security\Salt: Replace \_\_SALT\_\_ with an arbitrary string (will be done automatically, if composer install method is used).
