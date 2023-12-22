@@ -1,4 +1,4 @@
-Configuration option [adminInterface](3-configuration#admininterface) must be enabled to access and use the admin interface, which can be reached by URL `http://yourdomain.org/preferendum/admin`
+Configuration option [adminInterface](3-configuration#admininterface) must be enabled to access and use the admin interface, which can be reached by URL `yourdomain.com/preferendum/admin`
 
 **Default credentials:** admin/admin
 
