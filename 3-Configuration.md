@@ -55,17 +55,17 @@ _Default:_ 'opt_PollPassword' => false,
 
 ### opt_SendEntryEmail
 Send an email after new poll entry. After enabling this feature, it can be dis-/enabled for each poll separately and receiver can be defined.\
-Remark: "EmailTransport" has to be configured in `app_local.php` to be able to use it (see chapter [Email](#email) below)!\
+Remark: "EmailTransport" has to be configured in `app_local.php` to be able to use it (see chapter [Email](../3.1-Email-setup))!\
 _Default:_ 'opt_SendEntryEmail' => false,
 
 ### opt_SendEntryEmail
 Send an email after new poll comment. After enabling this feature, it can be dis-/enabled for each poll separately and receiver can be defined.\
-Remark: "EmailTransport" has to be configured in `app_local.php` to be able to use it (see chapter [Email](#email) below)!\
+Remark: "EmailTransport" has to be configured in `app_local.php` to be able to use it (see chapter [Email](../3.1-Email-setup))!\
 _Default:_ 'opt_SendCommentEmail' => false,
 
 ### opt_SendPollCreationEmail
 Send an email with poll links after poll creation. After enabling this feature, it can be dis-/enabled for each poll separately and receiver can be defined.\
-Remark: "EmailTransport" has to be configured in `app_local.php` to be able to use it (see chapter [Email](#email) below)!\
+Remark: "EmailTransport" has to be configured in `app_local.php` to be able to use it (see chapter [Email](../3.1-Email-setup))!\
 _Default:_ 'opt_SendPollCreationEmail' => false,
 
 ### opt_PollExpirationAfter
@@ -97,11 +97,11 @@ Date format for viewing comments (e.g. 'Y-m-d h:i a' or 'd.m.Y H:i'). See: https
 _Default:_ 'dateformatComments' => 'Y-m-d h:i a',
 
 ### deleteExpiredPollsAfter
-Lifespan (in days) of expired polls (0 = disabled at all) - see chapter [Cronjob](#cronjob) below!\
+Lifespan (in days) of expired polls (0 = disabled at all) - see chapter [Cronjob](../3.2-Cronjob)!\
 _Default:_ 'deleteExpiredPollsAfter' => 0,
 
 ### deleteInactivePollsAfter
-Lifespan (in days) of inactive polls (0 = disabled at all) - see chapter [Cronjob](#cronjob) below!\
+Lifespan (in days) of inactive polls (0 = disabled at all) - see chapter [Cronjob](../3.2-Cronjob)!\
 _Default:_ 'deleteInactivePollsAfter' => 0,
 
 ### headerLogo
