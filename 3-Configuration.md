@@ -111,37 +111,3 @@ _Default:_ 'headerLogo' => true,
 ### footerLink
 Footer Text and Link. Insert false if you want to remove the GitHub footer link. Hot tipp of the week: Consider being nice and leaving it there!\
 _Default:_ 'footerLink' => true,
-
-## Email
-If 'opt_SendEntryEmail', 'opt_SendCommentEmail' or 'opt_SendPollCreationEmail' are enabled, "EmailTransport" has to be configured in `app_local.php` to be able to let the server send an email. See CakePHP documentation as well: https://book.cakephp.org/4/en/core-libraries/email.html#configuring-transports
-
-```php
-    'EmailTransport' => [
-        'default' => [
-            // Use 'Smtp' (together with host, username, password) or 'Mail' (using PHP mail() function)
-            'className' => 'Smtp',
-            'host' => 'smtp.example.de',
-            'port' => 25,
-            'username' => 'webmaster@example.de',
-            'password' => 'myfancypassword',
-            'client' => null,
-            'tls' => true,
-            'url' => env('EMAIL_TRANSPORT_DEFAULT_URL', null),
-        ],
-    ],
-
-    'Email' => [
-        'default' => [
-            'from' => 'webmaster@example.de',
-        ],
-    ],
-```
-
-## Cronjob
-If 'deleteInactivePollsAfter' or 'deleteExpiredPollsAfter' are enabled with a value > 0, **inactive** polls (*inactive* as in: no new answers and comments) or **expired** polls can be automatically deleted. PREFERendum comes with a cleanup function that you can set up to be executed periodically via a cronjob, e.g.
-
-`0 0 1 * * /usr/bin/php /var/www/html/preferendum/polls/cleanup`
-
-The cleanup script will then delete all inactive/expired polls that became too old.
-
-If cronjob cannot be used, one can manually delete inactive/expired polls through the admin interface.
