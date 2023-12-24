@@ -11,7 +11,7 @@
    1. Run `composer install --no-dev`. The install command will download all needed dependencies.
    1. Proceed with **4.**
 1. In `config/app_local.php` change the following entries:
-   1. Datasources\Default: Set host, username, password, database according to your environment.
+   1. Datasources\Default: Set host, driver ('**Mysql**' for MySql/MariaDB or '**Postgres**' for PostgreSQL) username, password, database according to your environment.
    1. Security\Salt: Replace \_\_SALT\_\_ with an arbitrary string (will be done automatically, if composer install method is used).
 1. In `config/preferendum_features.php` configure the features as needed.
 1. Upload the 'preferendum' directory to your web server (root-directory or somewhere else)
