@@ -15,6 +15,6 @@
    1. Security\Salt: Replace \_\_SALT\_\_ with an arbitrary string (will be done automatically, if composer install method is used).
 1. In `config/preferendum_features.php` configure the features as needed.
 1. Upload the 'preferendum' directory to your web server (root-directory or somewhere else)
-1. Access `<your installation folder>/installdb` through your browser (e.g. `yourdomain.com/preferendum/installdb`)
-1. Delete `src/Controller/InstalldbController.php` from your server
+1. Access `<your installation folder>/Db/install` through your browser (e.g. `yourdomain.com/preferendum/Db/install`)
+1. Delete `src/Controller/DbController.php` from your server
 1. Enjoy!
