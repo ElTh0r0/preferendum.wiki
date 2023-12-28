@@ -66,6 +66,10 @@ _Default:_ `'opt_HidePollVotes' => false,`
 Add (optional) field to store user contact information together with entry. Only admin can see the user info. This feature can only be used, if [adminInterface](#admininterface) is enabled and if admin link is used for the poll!\
 _Default:_ `'opt_CollectUserinfo' => false,`
 
+### opt_AnonymousVotes
+Add (optional) field to make a poll with anonymous votes (no user name stored/shown)
+_Default:_ `'opt_AnonymousVotes' => false,`
+
 ### opt_PollPassword
 Add (optional) field to protect access to poll with a password.\
 _Default:_ `'opt_PollPassword' => false,`
