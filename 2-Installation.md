@@ -15,6 +15,7 @@
    1. Security\Salt: Replace \_\_SALT\_\_ with an arbitrary string (will be done automatically, if composer install method is used).
    1. If [admin interface](5-Admin-interface) shall be used later, one can define user name/password of the initial administrator user at the top of `src/Controller/DbController.php`:
 ```php
+...
 class DbController extends AppController
 {
     const DEFAULT_ADMIN_USER = 'admin';
