@@ -1,4 +1,4 @@
-1. Create an empty MySql database on your server, note down the DB host address, user name and password
+1. Create an empty MariaDB/MySql/PostgreSQL database on your server, note down the DB host address, user name and password
 1. Install option #1:
    1. Download the latest PREFERendum release archive **preferendum_vX.X.X.zip** from [releases](https://github.com/ElTh0r0/preferendum/releases)
    1. Extract the contents of the archive into a new directory (e.g. 'preferendum' on your computer)
