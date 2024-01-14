@@ -67,7 +67,7 @@ Add (optional) field to store user contact information together with entry. Only
 _Default:_ `'opt_CollectUserinfo' => false,`
 
 ### opt_AnonymousVotes
-Add (optional) field to make a poll with anonymous votes (no user name stored/shown)
+Add (optional) field to make a poll with anonymous votes (no user name stored/shown)\
 _Default:_ `'opt_AnonymousVotes' => false,`
 
 ### opt_PollPassword
