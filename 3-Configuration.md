@@ -55,6 +55,10 @@ _Default:_ `'opt_AdminLinks' => false,`
 Turn on (true) / off (false) that users can change their entry through a personal link. This feature can only be used, if [alwaysUseAdminLinks](#alwaysuseadminlinks) OR [opt_AdminLinks](#opt_adminlinks) is enabled and used, too!\
 _Default:_ `'opt_AllowChangeEntry' => true,`
 
+### opt_SendChangeEntryLink
+Added with **v0.6.0** - Turn on (true) / off (false) that users can send themselves their edit link by email. This feature can only be used, if [opt_AllowChangeEntry](#opt_AllowChangeEntry) is used.\
+_Default:_ `'opt_SendChangeEntryLink' => false,`
+
 ### opt_Comments
 If [alwaysAllowComments](#alwaysallowcomments) is disabled, turn on (true) / off (false) to allow comments optionally for each poll.\
 _Default:_ `'opt_Comments' => false,`
