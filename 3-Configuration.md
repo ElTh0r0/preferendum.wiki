@@ -111,6 +111,10 @@ _Default:_ `'deleteInactivePollsAfter' => 0,`
 Maximum number of options / dates per poll.\
 _Default:_ `'maxPollOptions' => 30,`
 
+### toggleTheme
+Added with **v0.6.0** - Enable switching between a light and a dark theme. For more information see [color customization](4-Customization#colors).\
+_Default:_ `'toggleTheme' => true,`
+
 ### headerLogo
 Header Logo (set to true if you want to show header logo, false otherwise)\
 _Default:_ `'headerLogo' => true,`
