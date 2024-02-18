@@ -22,6 +22,10 @@ _Default:_ `'dateformatComments' => 'Y-m-d h:i a',`
 Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](5-Admin-interface) for more information.\
 _Default:_ `'adminInterface' => false,`
 
+### sendBackendUserPwReset
+Added with **v0.6.0** - Turn on (true) / off (false) that backend users can request password reset by email. This feature can only be used, if [adminInterface] is enabled, too!\
+_Default:_ `'sendBackendUserPwReset' => false,`
+
 ### restrictPollCreation
 Turn on (true) / off (false) that only 'admin' or 'polladmin' users can create polls. This feature can only be used, if [adminInterface](#admininterface) is enabled, too!\
 _Default:_ `'restrictPollCreation' => false,`
