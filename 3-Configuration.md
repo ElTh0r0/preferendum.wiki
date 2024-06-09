@@ -104,6 +104,10 @@ _Default:_ `'opt_SendPollCreationEmail' => false,`
 Optionally lock poll automatically at a certain date (0 = disabled at all). Defined value will be used as default offset from today during poll creation, but date can be freely chosen by creator.\
 _Default:_ `'opt_PollExpirationAfter' => 0,`
 
+### opt_MaxEntriesPerOption
+Added with **v0.7.0** - Optionally define maximum number of entries per option.\
+_Default:_ `'opt_MaxEntriesPerOption' => false,`
+
 ## Misc
 ### deleteExpiredPollsAfter
 Lifespan (in days) of expired polls (0 = disabled at all) - [Cronjob](3.2-Cronjob) required!\
