@@ -5,7 +5,7 @@ Configuration option [adminInterface](4-configuration#admininterface) must be en
 If you are enabling this feature, please change the password after the installation!
 
 ## Poll administration
-Depending on the user role (see [User management](#user_management) below), one can search, view, edit and delete existing polls.
+Depending on the user role (see [User management](#user-management) below), one can search, view, edit and delete existing polls.
 
 ![admin_interface](https://github.com/ElTh0r0/preferendum/assets/26674558/bf228ba1-72ec-4c0b-8235-e7a2bbec0138)
 
