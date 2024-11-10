@@ -3,7 +3,7 @@ You can turn on/off and configure all the available features (like admin interfa
 ## Main options
 ### defaultLocale
 Define the UI language - current available languages: en_US, de_DE\
-If you want to support PREFERendum by adding new translations, please see chapter [Help translating](4-Customization#help-translating).\
+If you want to support PREFERendum by adding new translations, please see chapter [Help translating](5-Customization#help-translating).\
 _Default:_ `'defaultLocale' => 'en_US',`
 
 ### defaultTimezone
@@ -19,7 +19,7 @@ Date format for viewing comments (e.g. 'Y-m-d h:i a' or 'd.m.Y H:i'). See: https
 _Default:_ `'dateformatComments' => 'Y-m-d h:i a',`
 
 ### adminInterface
-Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](5-Admin-interface) for more information.\
+Turn on (true) / off (false) admin interface, which let you view, edit and delete any poll as well as managing backend users. See chapter [admin interface](6-Admin-interface) for more information.\
 _Default:_ `'adminInterface' => false,`
 
 ### sendBackendUserPwReset
@@ -122,7 +122,7 @@ Maximum number of options / dates per poll.\
 _Default:_ `'maxPollOptions' => 30,`
 
 ### toggleTheme
-Added with **v0.6.0** - Enable switching between a light and a dark theme. For more information see [color customization](4-Customization#colors).\
+Added with **v0.6.0** - Enable switching between a light and a dark theme. For more information see [color customization](5-Customization#colors).\
 _Default:_ `'toggleTheme' => true,`
 
 ### headerLogo
