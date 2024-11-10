@@ -1,7 +1,7 @@
-* PHP 7.4 or higher (including intl and mbstring extension)
+* PHP 8.1 or higher (including intl and mbstring extension)
 * A "MySql compatible" database:
-  * MySql (5.6 or higher)
-  * MariaDB (5.6 or higher)
-  * PostgreSQL (9.4 or higher)
+  * MySql (5.7 or higher)
+  * MariaDB (10.1 or higher)
+  * PostgreSQL (9.6 or higher)
 
-For details, see the documentation of CakePHP - current version of PREFERendum is based on **CakePHP v4.x**: https://book.cakephp.org/4/en/installation.html
+For details, see the documentation of CakePHP - current version of PREFERendum is based on **CakePHP v5.x**: https://book.cakephp.org/5/en/installation.html
