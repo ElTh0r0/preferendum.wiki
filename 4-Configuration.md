@@ -24,7 +24,7 @@ _Default:_ `'adminInterface' => false,`
 
 ### sendBackendUserPwReset
 Added with **v0.6.0** - Turn on (true) / off (false) that backend users can request password reset by email. This feature can only be used, if [adminInterface] is enabled, too!\
-Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](3.1-Email-setup))!\
+Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](4.1-Email-setup))!\
 _Default:_ `'sendBackendUserPwReset' => false,`
 
 ### restrictPollCreation
@@ -62,7 +62,7 @@ _Default:_ `'opt_AllowChangeEntry' => true,`
 
 ### opt_SendChangeEntryLink
 Added with **v0.6.0** - Turn on (true) / off (false) that users can send themselves their edit link by email. This feature can only be used, if [opt_AllowChangeEntry](#opt_AllowChangeEntry) is used.\
-Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](3.1-Email-setup))!\
+Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](4.1-Email-setup))!\
 _Default:_ `'opt_SendChangeEntryLink' => false,`
 
 ### opt_Comments
@@ -87,17 +87,17 @@ _Default:_ `'opt_PollPassword' => false,`
 
 ### opt_SendEntryEmail
 Send an email after new poll entry. After enabling this feature, it can be dis-/enabled for each poll separately and receiver can be defined.\
-Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](3.1-Email-setup))!\
+Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](4.1-Email-setup))!\
 _Default:_ `'opt_SendEntryEmail' => false,`
 
 ### opt_SendCommentEmail
 Send an email after new poll comment. After enabling this feature, it can be dis-/enabled for each poll separately and receiver can be defined.\
-Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](3.1-Email-setup))!\
+Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](4.1-Email-setup))!\
 _Default:_ `'opt_SendCommentEmail' => false,`
 
 ### opt_SendPollCreationEmail
 Send an email with poll links after poll creation. After enabling this feature, it can be dis-/enabled for each poll separately and receiver can be defined.\
-Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](3.1-Email-setup))!\
+Remark: 'EmailTransport' has to be configured in `config/app_local.php` to be able to use it (see chapter [Email setup](4.1-Email-setup))!\
 _Default:_ `'opt_SendPollCreationEmail' => false,`
 
 ### opt_PollExpirationAfter
@@ -110,11 +110,11 @@ _Default:_ `'opt_MaxEntriesPerOption' => false,`
 
 ## Misc
 ### deleteExpiredPollsAfter
-Lifespan (in days) of expired polls (0 = disabled at all) - [Cronjob](3.2-Cronjob) required!\
+Lifespan (in days) of expired polls (0 = disabled at all) - [Cronjob](4.2-Cronjob) required!\
 _Default:_ `'deleteExpiredPollsAfter' => 0,`
 
 ### deleteInactivePollsAfter
-Lifespan (in days) of inactive polls (0 = disabled at all) - [Cronjob](3.2-Cronjob) required!\
+Lifespan (in days) of inactive polls (0 = disabled at all) - [Cronjob](4.2-Cronjob) required!\
 _Default:_ `'deleteInactivePollsAfter' => 0,`
 
 ### maxPollOptions
