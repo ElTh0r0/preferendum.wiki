@@ -121,6 +121,10 @@ _Default:_ `'deleteInactivePollsAfter' => 0,`
 Maximum number of options / dates per poll.\
 _Default:_ `'maxPollOptions' => 30,`
 
+### defaultTheme
+Added with **v0.8.1** - Select default theme ('light' or 'dark'). For more information see [color customization](5-Customization#colors).\
+_Default:_ `'defaultTheme' => light',`
+
 ### toggleTheme
 Added with **v0.6.0** - Enable switching between a light and a dark theme. For more information see [color customization](5-Customization#colors).\
 _Default:_ `'toggleTheme' => true,`
