@@ -11,6 +11,7 @@
    1. Run `composer install --no-dev`. The install command will download all needed dependencies.
    1. Proceed with **4.**
 1. In `config/app_local.php` change the following entries:
+   1. App\fullBaseUrl: Set base URL to use for absolute links (e.g. 'https://yourdomain.com')
    1. Datasources\Default: Set host, driver ('**Mysql**' for MySql/MariaDB or '**Postgres**' for PostgreSQL) username, password, database according to your environment.
    1. Security\Salt: Replace \_\_SALT\_\_ with an arbitrary string (will be done automatically, if composer install method is used).
    1. If [admin interface](6-Admin-interface) shall be used later, one can define user name/password of the initial administrator user at the top of `src/Controller/DbController.php`:
