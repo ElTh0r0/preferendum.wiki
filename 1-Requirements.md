@@ -1,4 +1,4 @@
-* PHP 8.1 or higher (including intl and mbstring extension)
+* PHP 8.2 or higher (including intl and mbstring extension)
 * A "MySql compatible" database:
   * MySql (5.7 or higher)
   * MariaDB (10.1 or higher)
