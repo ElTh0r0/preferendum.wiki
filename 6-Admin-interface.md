@@ -17,8 +17,8 @@ One can create, edit and delete three types of users:
 * **polladmin**:
    * Same as 'viewer' above
    * Access, edit and delete every poll
-   * If [restrictPollCreation](4-Configuration#restrictPollCreation) is enabled only 'polladmin' (and 'admin') can create polls
-   * If [exportCsv](4-Configuration#exportCsv) is enabled only 'polladmin' (and 'admin') can export polls
+   * If [restrictPollCreation](4-Configuration#restrictpollcreation) is enabled only 'polladmin' (and 'admin') can create polls
+   * If [exportCsv](4-Configuration#exportcsv) is enabled only 'polladmin' (and 'admin') can export polls
 * **admin**:
    * Same as 'polladmin' above
    * Create, edit and delete users
