@@ -7,7 +7,7 @@ If you are enabling this feature, please change the password after the installat
 ## Poll administration
 Depending on the user role (see [User management](#user-management) below), one can search, view, edit and delete existing polls.
 
-![admin_interface](https://github.com/user-attachments/assets/7d01d873-3fbf-41a1-b1c9-e5e6349f6f3e)
+![admin_interface](img/admin_polls.png)
 
 ## User management
 One can create, edit and delete three types of users:
@@ -23,4 +23,4 @@ One can create, edit and delete three types of users:
    * Same as 'polladmin' above
    * Create, edit and delete users
 
-![user_management](https://github.com/user-attachments/assets/6be7faa1-5ab3-46d4-8cac-8c21faadc0dc)
+![user_management](img/admin_user.png)
