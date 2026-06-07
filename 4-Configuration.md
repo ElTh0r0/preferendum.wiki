@@ -134,5 +134,5 @@ Header Logo (set to true if you want to show header logo, false otherwise)\
 _Default:_ `'headerLogo' => true,`
 
 ### footerLink
-Footer Text and Link. Insert false if you want to remove the GitHub footer link. Hot tipp of the week: Consider being nice and leaving it there!\
+Footer Text and Link. Insert false if you want to remove the Codeberg footer link. Hot tipp of the week: Consider being nice and leaving it there!\
 _Default:_ `'footerLink' => true,`
