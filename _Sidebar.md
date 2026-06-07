@@ -1,0 +1,9 @@
+- [[Home](0-Home)]
+- [Requirements](1-Requirements)
+- [Installation](2-Installation)
+- [Update](3-Update)
+- [Configuration](4-Configuration)
+ - [Email-setup](4.1-Email-setup)
+ - [Cronjob](4.2-Cronjob)
+- [Customization](5-Customization)
+- [Admin interface](6-Admin-interface)
