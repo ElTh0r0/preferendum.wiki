@@ -1,4 +1,4 @@
-- [Home](0-Home)
+- [Home](Home)
 - [Requirements](1-Requirements)
 - [Installation](2-Installation)
 - [Update](3-Update)
