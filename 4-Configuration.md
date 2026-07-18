@@ -109,6 +109,11 @@ Added with **v0.7.0** - Optionally define maximum number of entries per option.\
 _Default:_ `'opt_MaxEntriesPerOption' => false,`
 
 ## Misc
+### altchaBotProtection
+Added with **v0.10.0** - Turn on(true)/off(false) bot protection using [Altcha](https://altcha.org/) captcha, a privacy-first alternative to reCAPTCHA. It is used when adding a new poll, entry or comment and when requesting a new password.
+If turned on, and you want to use the local shipped Altcha js file, please see the 'Altcha\jsUrl' in `config/app_local.php`
+_Default:_ `'altchaBotProtection' => false,`
+
 ### deleteExpiredPollsAfter
 Lifespan (in days) of expired polls (0 = disabled at all) - [Cronjob](4.2-Cronjob) required!\
 _Default:_ `'deleteExpiredPollsAfter' => 0,`
