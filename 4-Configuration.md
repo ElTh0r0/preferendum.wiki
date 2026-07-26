@@ -110,9 +110,14 @@ _Default:_ `'opt_MaxEntriesPerOption' => false,`
 
 ## Misc
 ### altchaBotProtection
-Added with **v0.10.0** - Turn on(true)/off(false) bot protection using [Altcha](https://altcha.org/) captcha, a privacy-first alternative to reCAPTCHA. It is used when adding a new poll, entry or comment and when requesting a new password.
+Added with **v0.10.0** - Turn on(true)/off(false) bot protection using [Altcha](https://altcha.org/) captcha, a privacy-first alternative to reCAPTCHA. It is used when adding a new poll, entry or comment and when requesting a new password.\
 If turned on, and you want to use the local shipped Altcha js file, please see the 'Altcha\jsUrl' in `config/app_local.php`\
 _Default:_ `'altchaBotProtection' => false,`
+
+### bruteForceProtection
+Added with **v0.10.0** - Turn on(true)/off(false) brute force protection\
+If turned on, and you want to adjust the number of retries/time window see the 'RateLimitMiddleware' entries in `src/Application.php`\
+_Default:_ `'bruteForceProtection' => false,`
 
 ### deleteExpiredPollsAfter
 Lifespan (in days) of expired polls (0 = disabled at all) - [Cronjob](4.2-Cronjob) required!\
