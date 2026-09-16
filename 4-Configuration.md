@@ -2,12 +2,12 @@ You can turn on/off and configure all the available features (like admin interfa
 
 ## Main options
 ### defaultLocale
-Define the UI language - current available languages: en_US, de_DE\
+Define the UI language - current available languages: 'en_US', 'de_DE', 'ru'\
 If you want to support PREFERendum by adding new translations, please see chapter [Help translating](5-Customization#help-translating).\
 _Default:_ `'defaultLocale' => 'en_US',`
 
 ### defaultTimezone
-Define the used timezone (e.g. UTC, Europe/Berlin, ...)\
+Define the used timezone (e.g. 'UTC', 'Europe/Berlin', ...)\
 _Default:_ `'defaultTimezone' => 'UTC',`
 
 ### datepickerFormat
